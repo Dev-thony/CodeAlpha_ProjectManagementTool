@@ -33,7 +33,8 @@ docs
 AGENTS.md
 CLAUDE.md
 PROJECT_CONTEXT.md
-README.md 
+README.md
+AI_ENGINEERING_RESOURCE_POLICY.md
 !.vscode/settings.json
 !.vscode/extensions.json
 !.vscode/tasks.json
